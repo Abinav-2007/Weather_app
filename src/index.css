@@ -1,0 +1,15 @@
+*
+{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Poppins', sans-serif;
+}
+
+.app
+{
+    min-height: 100vh;
+    display: grid;
+    flex-direction: column;
+    background-color: #e2d4ff
+}
